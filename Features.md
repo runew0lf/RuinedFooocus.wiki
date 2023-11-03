@@ -1,10 +1,42 @@
-## Features
-* Controlnet: A feature that allows users to upload a base image and modify it with text prompts.
+# Features
 
-* Custom performances: A feature that allows users to save their own performance settings and load them back easily.
+# Hurt me plenty
 
-* Random prompt: A feature that generates a completely random prompt from onebuttonprompt.
+Click the checkbox in the lower left corner to access more settings.
 
-* Render different subjects: A feature that allows users to process a list of prompts separated by “—”.
+While other Stable Diffusion user interfaces gives you access to lots and lots of settings like steps, cfg, samplers, schedulers, seeds, width and height, RuinedFooocus tries to hide as much of the confusing details as possible. Most of the time the default Performance and Aspect Ratio presets will be more than enough, but if you want to tweak settings to fit your needs you can always add your own.
 
-* Subdirectory support: A feature that allows users to organize their models and loras into subfolders.
+If you want to try different settings, select `Custom...`. The settings will be used when generating images and when you find a setting you like, give it a name and press `Save`.
+
+# PowerUp
+
+![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/ffb082ad-3141-46b9-956c-cc7c1aa39bd8)
+
+Here you have things like Controlnet, img2img and Upscale. These are features that allows users to upload a base image and modify it with text prompts.
+
+And just as with Performance, you have a selection of presets. If you want to experiment more, select `Custom...`.
+
+# Multiple prompts
+
+![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/1a853911-26ac-4d36-bf3f-84a1d4eaf79f)
+
+You can split up prompts with `---` in the prompt. Lettings you generate multiple different prompts at a time.
+
+#  Random prompt with "One Button"
+
+This will automatically generate a completely random prompt using [OneButtonPrompt](https://github.com/AIrjen/OneButtonPrompt).
+It can also be used together with "Multiple prompt" by clicking `Add To Prompt` and they will be separated with `---` and let you generate lots of random images at once.
+
+# Metadata
+
+The settings used during generation will be saved in the images. If you drag-drop an image into the main image-box, the meta data will be read and shown in the prompt.
+
+This metadata is stored as json and might look a bit confusing. But...
+
+# Using json metadata as prompt
+
+The json metadata from images can be used directly as a prompt and (hopefully) re-generate an image the same way it was created. Used together with Multiple Prompts you can generate a batch of images with different settings, testing different models or other settings.
+
+# Subdirectory support
+
+If you have a lot of models or LoRAs you can organize them in subfolders. 
