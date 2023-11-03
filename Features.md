@@ -20,7 +20,7 @@ And just as with Performance, you have a selection of presets. If you want to ex
 
 ![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/1a853911-26ac-4d36-bf3f-84a1d4eaf79f)
 
-You can split up prompts with `---` in the prompt. Lettings you generate multiple different prompts at a time.
+You can split up prompts with `---` in the prompt. Letting you generate multiple different prompts at a time.
 
 #  Random prompt with "One Button"
 
@@ -31,12 +31,24 @@ It can also be used together with "Multiple prompt" by clicking `Add To Prompt` 
 
 The settings used during generation will be saved in the images. If you drag-drop an image into the main image-box, the meta data will be read and shown in the prompt.
 
-This metadata is stored as json and might look a bit confusing. But...
-
 # Using json metadata as prompt
 
 The json metadata from images can be used directly as a prompt and (hopefully) re-generate an image the same way it was created. Used together with Multiple Prompts you can generate a batch of images with different settings, testing different models or other settings.
 
+While this might seem like a complicated way to view information from old images, there are are couple of nifty things you can do. Internally when generating an image _all_ settings will be taken from the web interface and then overwritten by the json data. This mean you could give a prompt like this `{"Prompt": "cat", "Negative": "cartoon", "seed": 123}` and control the negative prompt and seed from the main prompt.
+
+Used together with Multiple Prompts you can generate series of images with different settings, allowing you to almost do the same things as what a script like `XYZ plot` in other web ui's.
+
 # Subdirectory support
 
-If you have a lot of models or LoRAs you can organize them in subfolders. 
+If you have a lot of models or LoRAs you can organize them in subfolders.
+
+# Styles
+
+![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/a4d23ca0-95d3-4885-aea9-d4fa05be0aff)
+
+Here you can select different presets to enhance your prompt. These are active as soon as you select them but if you want to see what they look like you can press `Send Style to prompt`.
+
+# Inline styles
+
+You can also add styles directly in the prompt. Example: `<style:sai-cinematic>`
