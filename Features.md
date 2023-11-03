@@ -35,9 +35,9 @@ The settings used during generation will be saved in the images. If you drag-dro
 
 The json metadata from images can be used directly as a prompt and (hopefully) re-generate an image the same way it was created. Used together with Multiple Prompts you can generate a batch of images with different settings, testing different models or other settings.
 
-While this might seem like a complicated way to view information from old images, there are are couple of nifty things you can do. Internally when generating an image _all_ settings will be taken from the web interface and then overwritten by the json data. This mean you could give a prompt like this `{"Prompt": "cat", "Negative": "cartoon", "seed": 123}` and control the negative prompt and seed from the main prompt.
+While this might seem like a complicated way to view information from old images, there are are couple of nifty things you can do. Internally when generating an image _all_ settings will be taken from the web interface and then overwritten by the json data. This mean you could give a prompt like this `{"Prompt": "cat", "Negative": "cartoon", "seed": 123}` and control the negative prompt and seed from the main prompt while still using the others settings from the ui. (Note that when using json in a prompt, styles from the ui will be ignored. This is to make things work properly when re-generating images.)
 
-Used together with Multiple Prompts you can generate series of images with different settings, allowing you to almost do the same things as what a script like `XYZ plot` in other web ui's.
+Used together with Multiple Prompts you can generate series of images with different settings, allowing you to almost do the same things as what a script like `XYZ plot` in other web ui's would do.
 
 # Subdirectory support
 
