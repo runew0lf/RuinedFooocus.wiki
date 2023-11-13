@@ -39,6 +39,7 @@ All `__onebutton__` wildcards work with subject override, it can be typed like t
 `__onebuttonprompt:keanu reeves__`
 
 Or
+
 `__onebuttonanimal:cute dog__`
 
 etc.
