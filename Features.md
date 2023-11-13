@@ -27,6 +27,26 @@ You can split up prompts with `---` in the prompt. Letting you generate multiple
 This will automatically generate a completely random prompt using [OneButtonPrompt](https://github.com/AIrjen/OneButtonPrompt).
 It can also be used together with "Multiple prompt" by clicking `Add To Prompt` and they will be separated with `---` and let you generate lots of random images at once.
 
+#  OneButtonPrompt style wildcards in RF:
+`__onebuttonprompt__` --> Executes a random one button prompt with all standard settings. Useful for iterating through many images at once.
+`__onebuttonsubject__` --> Executes a tiny one button prompt, just the subject, no other frills, images types or other stuff. Great for using with styles!
+`__onebuttonhumanoid__`, `__onebuttonmale__`, `__onebuttonfemale__`, same as above, but for all humans, males or females
+`__onebuttonanimal__`, `__onebuttonlandscape__`, `__onebuttonobject__`, `__onebuttonconcept__`, same as above, but for those specific types.
+
+All `__onebutton__` wildcards work with subject override, it can be typed like this:
+`__onebuttonprompt:keanu reeves__`
+or
+`__onebuttonanimal:cute dog__`
+
+etc.
+
+Wildcard stuff, most interesting stuff:
+`__charactertype__` --> Keanu Reeves as a `__charactertype__` character
+`__cardname__` --> mega wildcard, all your favourites such as black lotus, dark magician girl, ragfields helmet, and 20.000 others.
+`__episodetitle__` --> mega wildcard, names from episodes from tv shows
+`__poemline__` --> random line from a poem
+`__songline__` --> random line from a song 
+
 # Metadata
 
 The settings used during generation will be saved in the images. If you drag-drop an image into the main image-box, the meta data will be read and shown in the prompt.
