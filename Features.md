@@ -77,9 +77,3 @@ Here you can select different presets to enhance your prompt. These are active a
 # Inline styles
 
 You can also add styles directly in the prompt. Example: `<style:sai-cinematic>`
-
-# Faceswap and "groop"
-
-![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/f8f9b384-c123-4cbf-af04-4cd2170af409)
-
-There is also faceswapping. It works a bit differently from most other webui's. It will replace the face in the picture in the big preview image with the face in the input image. This will require an extra step instead of simply replacing any generated image, but will also allow you to upload any image you want. There is even a hidden feature where if you put an url to a gif in the prompt, it will download  the gif and replace the faces in it.
