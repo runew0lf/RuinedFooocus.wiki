@@ -78,24 +78,47 @@ Here you can select different presets to enhance your prompt. These are active a
 
 You can also add styles directly in the prompt. Example: `<style:sai-cinematic>`
 
-# Advanced prompt editing:
-* [bla|bla2|bla3] -> repeat each prompt
+# Advanced prompt editing
+RF supports all basic prompt editing and switching that is also supported in for example A1111. It also has some prompt editing techniques not found anywhere else.
+RF does support nesting of prompt editing. For example:
 
-A1111 style prompt editing:
-* [bla:bla2:16] --> after step 16, move on from bla1 to bla2
-* [bla:bla2:0.5] --> after 50% of steps move on from bla1 to bla2
+`[a [norwegian forest cat|red fox] playing in a snowy field::0.75], art by van gogh`
 
-* [bla1::16] --> remove bla1 after step 16
-* [bla1::0.5] --> remove bla1 after 50% of steps
+Note: Due to the nature of ComfyUI, it is not possible to combine advanced prompt editing with ControlNET. ControlNET will only be applied on the first step.
 
-Lets explore this space more, RF!
- 
-* [bla|bla2:bla3|bla4:16] --> after5 step 16, move on from [bla1|bla2] to [bla3|bla4]
-* [bla:bla2:16] --> after step 16, move on from bla1 to bla2
-* [bla1:0.5::0.75] --> Start and remove bla1 from the prompt at 50% and 75%
+## Basic prompt editing syntax
+This logic is great for merging words or concepts together. It is especially effective for combining faces of celebrities.
+* [cat|dog] -> Each step will switch between cat and dog
+* [waterfall|ancient ruin|magical elven city] -> Each step will switch between waterfall, ancient ruin and magical elven city
 
-* [bla1~bla2] --> Same as | but in steps of 10% of steps
-* [bla^bla2] --> slowly switch from bla to bla2 with a peak
-* [bla?bla2] --> random switch
-* [bla1/bla2] --> slowly switch from bla1 to bla2, but keeps bla2 after half
-* [bla1\bla2] --> start with bla1, but after half, slowly transform into bla2
+
+## A1111 style prompt editing syntax
+With : and :: it is possible to determine when to start or stop adding words to your prompt. When using whole numbers, it will use that as the exact step it should start or stop. When using decimals, it will determine that as a percentage of the steps.
+
+* [cat:dog:16] --> after step 16, change from cat to dog
+* [cat:dog:0.5] --> after 50% of steps, change from cat to dog
+
+* [cat:16] --> add cat after step 16
+* [cat:0.5] --> add cat after 50% of steps
+
+* [cat::16] --> remove cat after step 16
+* [cat::0.5] --> remove cat after 50% of steps
+
+* [cat:0.5::25] --> add cat after 50% of steps, but remove it after step 25.
+
+## RF style only syntax
+
+* [cat~dog] --> ~ functions similar as | but in steps of 10% of steps. Meaning with 30 steps, it will switch every 3 steps. So it becomes cat, cat, cat, dog, dog, dog, etc. Lowest it will go is 2 steps.
+
+* [cat^dog] --> ^ functions as a slow transformation from cat to dog with a peak in the middle of the steps. It uses a simple linear algoritm. It starts out with cat, and then slowly adds more dog, until the middle of the steps. Then it switches to mainly dog, and slowly removes cat.
+
+* [cat/dog] --> / functions as a slow transformation from cat to dog, but from the middle of the steps, it then moves entirely over to dog.
+* [cat\dog] --> \ functions as having cat at the first half of the steps. After the middle of the steps, it will slowly transform into dog. It can be used to give some highlights at the end of the scheduling. 
+
+* [cat?dog] --> ? functions as a randomizer, creating different results each time. It will randomly pick a value on each step. Is mainly for fun and experimentation.
+
+Here are some examples of the effects, on the same seed an model. The base prompt is used as following:
+
+`realism, photograph,lsdr, upper body shot, a woman wearing [plate armor|wedding dress], background is [winter forest|skyscrapers|large trees]`
+
+For each method, the | is replaced by the relevant function.
