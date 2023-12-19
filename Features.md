@@ -122,3 +122,5 @@ Here are some examples of the effects, on the same seed an model. The base promp
 `realism, photograph,lsdr, upper body shot, a woman wearing [plate armor|wedding dress], background is [winter forest|skyscrapers|large trees]`
 
 For each method, the | is replaced by the relevant function.
+
+![prompt_editing_examples](https://github.com/runew0lf/RuinedFooocus/assets/9966016/0e27887e-258b-47df-a3cd-7dc252c60fcc)
