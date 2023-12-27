@@ -27,7 +27,11 @@ You can split up prompts with `---` in the prompt. Letting you generate multiple
 This will automatically generate a completely random prompt using [OneButtonPrompt](https://github.com/AIrjen/OneButtonPrompt).
 It can also be used together with "Multiple prompt" by clicking `Add To Prompt` and they will be separated with `---` and let you generate lots of random images at once.
 
-#  OneButtonPrompt style wildcards in RF:
+#  OneButtonPrompt style wildcards in RF
+
+There are two types of One Button wildcards in RF. The first set is all around generating a subject. The second set is all about generating artists.
+
+## One Button subject wildcards
 
 * `__onebuttonprompt__` --> Executes a random one button prompt with all standard settings. Useful for iterating through many images at once.
 * `__onebuttonsubject__` --> Executes a tiny one button prompt, just the subject, no other frills, images types or other stuff. Great for using with styles!
@@ -36,16 +40,44 @@ It can also be used together with "Multiple prompt" by clicking `Add To Prompt` 
 
 All `__onebutton__` wildcards work with subject override, it can be typed like this:
 
-`__onebuttonprompt:keanu reeves__`
+`__onebuttonmale:keanu reeves__` Or `__onebuttonanimal:cute dog__` etc.
 
-Or
+## One Button artist wildcard
 
-`__onebuttonanimal:cute dog__`
+* `__onebuttonartist__` --> Executes a random one button prompt in artist only mode with all standard settings. Will create results such as `(dark art by Lisa Keene:1.1)` or `(graffiti art designed by Rone:0.9) and ROA`
 
-etc.
+These also work with subject override, to select a certain artist types from One Button Prompt.
 
+Example:
+`__onebuttonartist:fantasy__` Or `____onebuttonartist:popular__` Or `__onebuttonartist:fashion__`
 
-Wildcard stuff, most interesting stuff:
+Here is the list of artist categories supported:
+| category | | | |
+| --- | --- | --- | --- |
+| all | wild | popular | greg mode |
+| 3D  | comics| line drawing | sci-fi |
+| abstract | cubism | low contrast | sculpture |
+| angular | dark | luminism | seascape | space |
+| anime | detailed | magical realism | stained glass |
+| architecture | digital | manga | still life |
+| art nouveau | expressionism | melanin | storybook realism |
+| art deco | fantasy | messy | street art |
+| baroque | fashion | monochromatic | streetscape |
+| bauhaus | fauvism | nature | surrealism |
+| cartoon | figurativism | photography | symbolism |
+| character | graffiti | pop art | textile |
+| children's illustration | graphic design | portrait | ukiyo-e |
+| cityscape | high contrast | primitivism | vibrant |
+| cinema | horror | psychedelic | watercolor |
+| clean | impressionism | realism | whimsical |
+| cloudscape | installation | renaissance | |
+| collage | landscape | romanticism | |
+| colorful | light | scene | |
+
+## One Button subject wildcards
+
+Some wildcards have been ported over and usable as a wildcard directly:
+
 * `__charactertype__` --> Keanu Reeves as a `__charactertype__` character
 * `__cardname__` --> mega wildcard, all your favourites such as black lotus, dark magician girl, ragfields helmet, and 20.000 others.
 * `__episodetitle__` --> mega wildcard, names from episodes from tv shows
