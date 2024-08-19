@@ -68,6 +68,27 @@ The merge will show up under Models like this.
 
 Loading merges can take a while since you need to load all added models. If you want to save some time for the next time you want to check `Save cached safetensor of merged model` and a checkpoint will be saved in `RuinedFooocs\cache\merges`. The .merge files are small but take longer to load, checkpoint files are bigger (around 6GB) but loads faster. So it is up to you which you like better.
 
+If you want to edit/create a merge-file, simply open them in a text editor. You need a `base` model that the other models will be added to. The weight of the models can be any number, these are scaled down (or up) to the value in `normalize` to get a model that works nicely. You probably don't want to change normalize to anything but 1.0, but you are free to experiment.
+You can also add LoRAs. The weight of these are just as if you would add them in RF's web gui. And `cache` is if you want to generate a safetensors file or not.
+
+```
+{
+  "comment": "test",
+  "base": {
+    "name": "eldritchPhotography_v10.safetensors",
+    "weight": 1.0
+  },
+  "models": [
+    {
+      "name": "crystalClearXL_ccxl.safetensors",
+      "weight": 1.0
+    }
+  ],
+  "loras": [],
+  "normalize": 1.0,
+  "cache": false
+}
+```
 
 #  Random prompt with "One Button"
 
@@ -142,9 +163,13 @@ And just as with Performance, you have a selection of presets. If you want to ex
 
 # Info
 
-# Metadata
+This will show the metadata of the current image. And has some important links.
 
-The settings used during generation will be saved in the images. If you drag-drop an image into the main image-box, the meta data will be read and shown in the prompt.
+# Metadata or generate prompt from image
+
+The settings used during generation will be saved in the images. If you drag-drop an image into the main image-box, the meta data will be read and shown in the prompt. If the image isn't generated with RF and is missing metadata, RF will use an AI model generate a prompt from what it will "see" in the image. (This will only happen if your prompt box is empty, so you won't overwrite it by mistake.)
+
+![image](https://github.com/user-attachments/assets/d8c63208-6128-47cb-9e7b-f2682148c7c5)
 
 # Using json metadata as prompt
 
@@ -154,9 +179,6 @@ While this might seem like a complicated way to view information from old images
 
 Used together with Multiple Prompts you can generate series of images with different settings, allowing you to almost do the same things as what a script like `XYZ plot` in other web ui's would do.
 
-# Subdirectory support
-
-If you have a lot of models or LoRAs you can organize them in subfolders.
 
 # Styles
 
