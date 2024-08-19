@@ -169,7 +169,7 @@ This will show the metadata of the current image. And has some important links.
 
 The settings used during generation will be saved in the images. If you drag-drop an image into the main image-box, the meta data will be read and shown in the prompt. If the image isn't generated with RF and is missing metadata, RF will use an AI model generate a prompt from what it will "see" in the image. (This will only happen if your prompt box is empty, so you won't overwrite it by mistake.)
 
-![image](https://github.com/user-attachments/assets/d8c63208-6128-47cb-9e7b-f2682148c7c5)
+![image](https://github.com/user-attachments/assets/a78f9405-d97d-439e-bff2-223284c4912f)
 
 # Using json metadata as prompt
 
