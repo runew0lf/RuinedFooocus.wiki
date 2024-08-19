@@ -1,26 +1,73 @@
 # Features
 
-# Hurt me plenty
+# Simple prompting.
 
-Click the checkbox in the lower left corner to access more settings.
+As default this is what you see when you start RuinedFooocus (RF). Just a place for you prompt and an image window where your generated images will show up. RF tries to keep the attention on having fun and exploring prompts rather than pushing/forcing you to tweak a myriad of settings to get the "perfect" image. The settings are still there if you need them, but you tries to remind you that you probably don't.
 
-While other Stable Diffusion user interfaces gives you access to lots and lots of settings like steps, cfg, samplers, schedulers, seeds, width and height, RuinedFooocus tries to hide as much of the confusing details as possible. Most of the time the default Performance and Aspect Ratio presets will be more than enough, but if you want to tweak settings to fit your needs you can always add your own.
+Just type what you want to see and press `Generate`. (Or press Ctrl+Enter)
 
-If you want to try different settings, select `Custom...`. The settings will be used when generating images and when you find a setting you like, give it a name and press `Save`.
+![image](https://github.com/user-attachments/assets/f53529c9-510a-4ae6-b73d-dccbf8555142)|![image](https://github.com/user-attachments/assets/7a6f05b6-0590-4d6e-8f90-f75ff59c1b9b)
+:-------------------------:|:-------------------------:
+At start up             | Your first generated image
 
-# PowerUp
+# Multiple Prompts
 
-![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/ffb082ad-3141-46b9-956c-cc7c1aa39bd8)
-
-Here you have things like Controlnet, img2img and Upscale. These are features that allows users to upload a base image and modify it with text prompts.
-
-And just as with Performance, you have a selection of presets. If you want to experiment more, select `Custom...`.
-
-# Multiple prompts
+RF has a bunch of tricks. One of those is Multiple Prompts. 
+You can split up your prompt with `---`. Letting you generate multiple different prompts at a time.
 
 ![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/1a853911-26ac-4d36-bf3f-84a1d4eaf79f)
 
-You can split up prompts with `---` in the prompt. Letting you generate multiple different prompts at a time.
+# Hurt me plenty
+
+To get access to more settings, click the checkbox in the lower left corner.
+
+# Settings
+
+While other Stable Diffusion user interfaces gives you access to lots and lots of settings like steps, cfg, samplers, schedulers, seeds, width and height, RF tries to hide as much of the confusing details as possible. Most of the time the default Performance and Aspect Ratio presets will be more than enough, but if you want to tweak settings to fit your needs you can always add your own.
+
+If you want to try different settings, select `Custom...`. The settings will be used when generating images and when you find a setting you like, give it a name and press `Save`.
+
+![image](https://github.com/user-attachments/assets/89d8079c-980c-40b0-83b7-002482227777)
+
+* Performance - List of generation presets.
+* Aspect Ratios - Here you can set the size of the images.
+* Styles Selection - Long list of styles that can be added to the prompt to give it more flair.
+* Send Style to Prompt - Apply the styles to the prompt directly instead of during generation. Good if you want to edit the result.
+* Image Number - The number of images to be generated. If you set this to 0 RF will keep generating infinitely.
+* Auto Negative Prompt - Automatically creates a Negative Prompt.
+* Negative Prompt - Here you can specify things you don't want in the resulting images.
+* Random Seed - Every image starts as an image of random noise, this is the seed number that will create that randomness. Unless you want to re-generate the same image you can keep this set to random.
+
+# Models - Model
+
+Here you can select which model to use.
+
+![image](https://github.com/user-attachments/assets/2c1738ee-a92d-4758-b15f-234bbd412763)
+
+Previews are downloaded from [CivitAI](civit.ai). If a model can't be found it will show up as a "Warning". If you want to change the image for a model, look in `RuinedFooocus\cache\checkpoints` or `RuinedFooocus\cache\loras`. Simply replace the image there and it should show up in RF.
+
+# Models - LoRAs
+
+LoRA (Low-Rank Adaptation) are like patches for your model. They can add styles, characters, poses or items to your result.
+
+![image](https://github.com/user-attachments/assets/25e274d2-9189-4148-8c54-2a55e2252dcd)
+
+To add a LoRA, click on the `+` and select the one you want. Select a LoRA and click `-` to remove it. If you select a LoRA and drag the slider above them you can set the strength, how much it will affect the model.
+
+At the bottom you will see the trigger words used by the LoRAs. They are collected from CivitAI, and if you wish to change them each LoRA has a .txt file in `RuinedFooocus\cache\loras` you can edit. 
+
+# Models - MergeMaker
+
+![image](https://github.com/user-attachments/assets/48e273d1-2a14-4a3d-8da9-9f5fd524b102)
+
+If you have been looking for models to download you have probably seen "checkpoint merges". These are models that instead of being trained, is a mixture of other models, to create a new one that has the features the creator wants. You can make your own by adding models (and LoRAs) just as you you did with LoRAs above. Give it a name, a short comment and press `Save`.
+
+The merge will show up under Models like this.
+
+![image](https://github.com/user-attachments/assets/16057ac5-2b5e-4afe-a6b2-24b800d7a95e)
+
+Loading merges can take a while since you need to load all added models. If you want to save some time for the next time you want to check `Save cached safetensor of merged model` and a checkpoint will be saved in `RuinedFooocs\cache\merges`. The .merge files are small but take longer to load, checkpoint files are bigger (around 6GB) but loads faster. So it is up to you which you like better.
+
 
 #  Random prompt with "One Button"
 
@@ -83,6 +130,17 @@ Some wildcards have been ported over and usable as a wildcard directly:
 * `__episodetitle__` --> mega wildcard, names from episodes from tv shows
 * `__poemline__` --> random line from a poem
 * `__songline__` --> random line from a song 
+
+
+# PowerUp
+
+![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/ffb082ad-3141-46b9-956c-cc7c1aa39bd8)
+
+Here you have things like Controlnet, img2img and Upscale. These are features that allows users to upload a base image and modify it with text prompts.
+
+And just as with Performance, you have a selection of presets. If you want to experiment more, select `Custom...`.
+
+# Info
 
 # Metadata
 
