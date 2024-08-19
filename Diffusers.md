@@ -1,5 +1,3 @@
-# Diffusers
-
 This is an experimental feature in RuinedFooocus mainly used for internal testing. It will allow you to download and use (some) models from    [HuggingFace](https://huggingface.co/).
 
 To download the models you can do it from within RF by giving the prompt `hf: <repo/name>`. These will be downloaded into `RuinedFooocus\models\diffusers\` and show up in the model list prefixed with a 🤗.
