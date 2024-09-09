@@ -22,5 +22,6 @@ You should now be able to use GGUF models and Flux safetensors that are missing 
 Some models that should work:
 * [city96/FLUX.1-dev-gguf](https://huggingface.co/city96/FLUX.1-dev-gguf) - Any of these
 * [city96/FLUX.1-schnell-gguf](https://huggingface.co/city96/FLUX.1-schnell-gguf) - Any of these.
+
+There are also models that contain everything and will work out-of-the-box:
 * A collection of models in [this discussion](https://github.com/runew0lf/RuinedFooocus/discussions/170#discussioncomment-10564794).
-* ...and many more.
