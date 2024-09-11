@@ -30,7 +30,7 @@ For gguf_clip2:
 * t5-v1_1-xxl-encoder-Q5_K_M.gguf
 * t5-v1_1-xxl-encoder-Q5_K_S.gguf
 * t5-v1_1-xxl-encoder-Q6_K.gguf
-' t5-v1_1-xxl-encoder-Q8_0.gguf
+* t5-v1_1-xxl-encoder-Q8_0.gguf
 * t5-v1_1-xxl-encoder-f16.gguf
 * t5-v1_1-xxl-encoder-f32.gguf
 
