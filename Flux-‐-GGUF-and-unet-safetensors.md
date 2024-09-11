@@ -14,8 +14,28 @@ Example:
   "gguf_clip2": "t5-v1_1-xxl-encoder-Q6_K.gguf",
   "gguf_vae": "ae.safetensors"
 ```
-
 (Make sure you don't misplace the commas at the end of the rows.)
+
+RuinedFooocus can automatically download some files. The list of known files are:
+
+For gguf_clip1:
+* clip_l.safetensors
+
+For gguf_clip2:
+* t5-v1_1-xxl-encoder-Q3_K_L.gguf
+* t5-v1_1-xxl-encoder-Q3_K_M.gguf
+* t5-v1_1-xxl-encoder-Q3_K_S.gguf
+* t5-v1_1-xxl-encoder-Q4_K_M.gguf
+* t5-v1_1-xxl-encoder-Q4_K_S.gguf
+* t5-v1_1-xxl-encoder-Q5_K_M.gguf
+* t5-v1_1-xxl-encoder-Q5_K_S.gguf
+* t5-v1_1-xxl-encoder-Q6_K.gguf
+' t5-v1_1-xxl-encoder-Q8_0.gguf
+* t5-v1_1-xxl-encoder-f16.gguf
+* t5-v1_1-xxl-encoder-f32.gguf
+
+For gguf_vae:
+* ae.safetensors
 
 You should now be able to use GGUF models and Flux safetensors that are missing clip, t5 and vae.
 
@@ -24,7 +44,6 @@ Some models that should work:
 * [city96/FLUX.1-schnell-gguf](https://huggingface.co/city96/FLUX.1-schnell-gguf) - Any of these.
 * https://civitai.com/models/647237/flux1-dev-gguf-q2k-q3ks-q4q41q4ks-q5q51q5ks-q6k-q8
 * https://civitai.com/models/648580/flux1-schnell-gguf-q2k-q3ks-q4q41q4ks-q5q51-q5ks-q6k-q8
-* 
 
 There are also models that contain everything and will work out-of-the-box:
 * A collection of models in [this discussion](https://github.com/runew0lf/RuinedFooocus/discussions/170#discussioncomment-10564794).
