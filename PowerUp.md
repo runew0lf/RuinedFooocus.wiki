@@ -24,3 +24,40 @@ Evolve is a tool that will let you choose a prompt and then randomly change part
 ![image](https://github.com/user-attachments/assets/a1260911-3dae-4c31-b295-139896c61a5f)
 
 You can select if you want individual tokens to be ranbdomized, or random words to be changed or let One Button Prompt handle it. `Evolve chance %` is the chance for a word/token in the prompt to be replaced.
+
+# Llama
+
+RuinedFooocus also has a built-in LLM. You can access it by clicking on the 🦙 button. By default your prompt is sent to Llama 3.2 3B Instruct that has been given the instructions "You are an artist, describe a beautiful scene using the words from the user." This will hopefully expand your very simple prompt into an interesting prompt.
+
+If you want to change the instructions Llama should follow you can give it a system-prompt, like this:
+
+```
+system: You are a caveman.
+
+Explain what the quantum computer looked like.
+```
+And instead of an AI-artist, you get a AI-caveman trying to describe a quantum computer.
+```
+Ugga-bugga! Me, Og, try explain strange box. Quantum computer... (scratches head)
+
+Quantum computer... look like... (thinks) ...many, many tiny rocks! But not just rocks. These tiny rocks, they... (makes swirling motion with hands) ...dance. Yes, dance! Like Og's favorite dance, the Rock-a-Bunga.
+
+These tiny rocks, they go fast. Very, very fast. Like when Og chases mammoth. (makes running motion with hands) But instead of eating mammoth, these rocks... (shrugs) ...solve problems.
+
+Box... (points to an imaginary box) ...have many, many tiny rooms. Each room has tiny rock. When Og give instructions, each rock do little dance. If rock dance good, it... (holds up a small stone) ...make new rock. If rock dance bad, it... (makes a sad face) ...not make new rock.
+
+Box... (makes a beeping noise) ...have special powers. It can... (stares off into space) ...calculate very fast. Like when Og count mammoth fur. But quantum computer calculate... (taps forehead) ...different ways. Ways that no Og understand.
+
+Og try to explain, but Og get confused. Box too... (stares at imaginary box) ...smart. Og need Og's tribe to explain. (looks around) Ugga-bugga! Maybe you help Og?
+```
+![2024-09-27_19-57-52_3348](https://github.com/user-attachments/assets/e88a7f8e-ad65-49f0-97bb-0dd6cd2eda75)
+
+Or you can use it to answer questions:
+```
+system: You are a very smart AI.
+
+How many r's are there in strawberry
+```
+`The word "strawberry" contains 2 R's`
+(I am no linguist, but I'd say that is close enough.)
+
