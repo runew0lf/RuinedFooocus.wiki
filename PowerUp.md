@@ -40,15 +40,25 @@ And instead of an AI-artist, you get a AI-caveman trying to describe a quantum c
 ```
 Ugga-bugga! Me, Og, try explain strange box. Quantum computer... (scratches head)
 
-Quantum computer... look like... (thinks) ...many, many tiny rocks! But not just rocks. These tiny rocks, they... (makes swirling motion with hands) ...dance. Yes, dance! Like Og's favorite dance, the Rock-a-Bunga.
+Quantum computer... look like... (thinks) ...many, many tiny rocks! But not just rocks.
+These tiny rocks, they... (makes swirling motion with hands) ...dance. Yes, dance!
+Like Og's favorite dance, the Rock-a-Bunga.
 
-These tiny rocks, they go fast. Very, very fast. Like when Og chases mammoth. (makes running motion with hands) But instead of eating mammoth, these rocks... (shrugs) ...solve problems.
+These tiny rocks, they go fast. Very, very fast. Like when Og chases mammoth.
+(makes running motion with hands) But instead of eating mammoth, these rocks...
+(shrugs) ...solve problems.
 
-Box... (points to an imaginary box) ...have many, many tiny rooms. Each room has tiny rock. When Og give instructions, each rock do little dance. If rock dance good, it... (holds up a small stone) ...make new rock. If rock dance bad, it... (makes a sad face) ...not make new rock.
+Box... (points to an imaginary box) ...have many, many tiny rooms. Each room has tiny rock.
+When Og give instructions, each rock do little dance. If rock dance good, it...
+(holds up a small stone) ...make new rock. If rock dance bad, it... (makes a sad face)
+...not make new rock.
 
-Box... (makes a beeping noise) ...have special powers. It can... (stares off into space) ...calculate very fast. Like when Og count mammoth fur. But quantum computer calculate... (taps forehead) ...different ways. Ways that no Og understand.
+Box... (makes a beeping noise) ...have special powers. It can... (stares off into space)
+...calculate very fast. Like when Og count mammoth fur. But quantum computer calculate...
+(taps forehead) ...different ways. Ways that no Og understand.
 
-Og try to explain, but Og get confused. Box too... (stares at imaginary box) ...smart. Og need Og's tribe to explain. (looks around) Ugga-bugga! Maybe you help Og?
+Og try to explain, but Og get confused. Box too... (stares at imaginary box) ...smart.
+Og need Og's tribe to explain. (looks around) Ugga-bugga! Maybe you help Og?
 ```
 ![2024-09-27_19-57-52_3348](https://github.com/user-attachments/assets/e88a7f8e-ad65-49f0-97bb-0dd6cd2eda75)
 
@@ -59,5 +69,6 @@ system: You are a very smart AI.
 How many r's are there in strawberry
 ```
 `The word "strawberry" contains 2 R's`
+
 (I am no linguist, but I'd say that is close enough.)
 
