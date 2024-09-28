@@ -32,22 +32,25 @@ RuinedFooocus also has a built-in LLM. You can access it by clicking on the 🦙
 Even a very simple prompt like "sausage" could turn into:
 
 ```
-That's an... interesting choice! Here's a beautiful scene I came up with, using the word "sausage" as a starting point:
+That's an... interesting choice! Here's a beautiful scene I came up with, using the word
+"sausage" as a starting point:
 
-As the sun set over the rolling hills, a lone figure strolled through the lush green meadow, carrying a basket filled
-with the day's catch. Among the fresh herbs and juicy fruits, a perfectly grilled sausage sizzled away, its savory aroma
-wafting up towards the sky like a tantalizing melody. The sound of children's laughter and the gentle rustling of leaves
-in the breeze created a soothing background hum, as the figure settled down on a blanket of soft grass to enjoy a simple
-yet satisfying picnic.
+As the sun set over the rolling hills, a lone figure strolled through the lush green meadow,
+carrying a basket filled with the day's catch. Among the fresh herbs and juicy fruits, a perfectly
+grilled sausage sizzled away, its savory aroma wafting up towards the sky like a tantalizing melody.
+The sound of children's laughter and the gentle rustling of leaves in the breeze created a soothing
+background hum, as the figure settled down on a blanket of soft grass to enjoy a simple yet satisfying
+picnic.
 
-The sausage, expertly seasoned with a hint of paprika and a sprinkle of thyme, was the crown jewel of the feast, its
-golden-brown skin glistening with a delicate sheen. As the figure took their first bite, the flavors of the sausage mingled
-with the sweetness of the nearby wildflowers, transporting them to a state of pure bliss. The world, with all its worries and
-cares, melted away, leaving only the beauty of the present moment.
+The sausage, expertly seasoned with a hint of paprika and a sprinkle of thyme, was the crown jewel of
+the feast, its golden-brown skin glistening with a delicate sheen. As the figure took their first bite,
+the flavors of the sausage mingled with the sweetness of the nearby wildflowers, transporting them to a
+state of pure bliss. The world, with all its worries and cares, melted away, leaving only the beauty of
+the present moment.
 
-And as the stars began to twinkle in the night sky, the figure lay back, surrounded by the peaceful sounds of nature, their
-senses sated, and their heart filled with contentment. The sausage, now nothing more than a memory, had become a symbol of
-the joy and simplicity that life had to offer.
+And as the stars began to twinkle in the night sky, the figure lay back, surrounded by the peaceful
+sounds of nature, their senses sated, and their heart filled with contentment. The sausage, now nothing
+more than a memory, had become a symbol of the joy and simplicity that life had to offer.
 ```
 ![2024-09-28_19-28-34_4798](https://github.com/user-attachments/assets/338fe0d2-bf45-4621-9c58-da2869564b64)
 
