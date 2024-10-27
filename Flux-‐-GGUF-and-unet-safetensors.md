@@ -1,6 +1,6 @@
 Ruined Fooocus has support for quantized GGUF Flux models that you can find here [city96/FLUX.1-dev-gguf](https://huggingface.co/city96/FLUX.1-dev-gguf) and [city96/FLUX.1-schnell-gguf](https://huggingface.co/city96/FLUX.1-schnell-gguf), and some of the Flux models found on CivitAI that only contain the Unet part.
 
-Since these are missing clip, t5 and the vae, you need to download these:
+Since these are missing clip, t5 and the vae, you might need to download these. This should be done automatically but you can do it manually if you want to use other models:
 
 * [comfyanonymous/flux_text_encoders](https://huggingface.co/comfyanonymous/flux_text_encoders/tree/main) - clip_l.safetensors, place in `models\clip`
 * [city96/t5-v1_1-xxl-encoder-gguf](https://huggingface.co/city96/t5-v1_1-xxl-encoder-gguf/tree/main) - t5-v1_1-xxl-encoder-Q3_K_S.gguf  ¹, put in `models\clip`
