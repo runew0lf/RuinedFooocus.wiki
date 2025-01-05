@@ -10,18 +10,19 @@ Since these are missing clip, t5 and the vae, you might need to download these. 
 
 Example:
 ```
-  "gguf_clip1": "flux_clip_l.safetensors",
-  "gguf_clip2": "t5-v1_1-xxl-encoder-Q6_K.gguf",
+  "clip_g": "clip_g.safetensors",
+  "clip_l": "clip_l.safetensors",
+  "clip_t5": "t5-v1_1-xxl-encoder-Q6_K.gguf",
   "gguf_vae": "ae.safetensors"
 ```
 (Make sure you don't misplace the commas at the end of the rows.)
 
 RuinedFooocus can automatically download some files. The list of known files are:
 
-For gguf_clip1:
+For clip_l:
 * clip_l.safetensors
 
-For gguf_clip2:
+For clip_t5:
 * t5-v1_1-xxl-encoder-Q3_K_L.gguf
 * t5-v1_1-xxl-encoder-Q3_K_M.gguf
 * t5-v1_1-xxl-encoder-Q3_K_S.gguf
