@@ -2,7 +2,7 @@
 
 # inbox
 
-There is a special folder `models\inbox\`. When RF starts, files in this folder will be check at [CivitAI](https://civitai.com/) and then moved to a sub-folder in `checkpoints` or `loras`. For example, SDXL models will be moved into `checkpoints\SDXL 1.0` and so on. A nice feature if you are lazy or if you aren't sure where to put your model.
+There is a special folder `models\inbox\`. When RF starts, the hash of the files in this folder will be checked with [CivitAI](https://civitai.com/) and then moved to a sub-folder in `checkpoints` or `loras`. For example, SDXL models will be moved into `checkpoints\SDXL 1.0` and so on. A nice feature if you are lazy or if you aren't sure where to put your model.
 
 # Previews
 
