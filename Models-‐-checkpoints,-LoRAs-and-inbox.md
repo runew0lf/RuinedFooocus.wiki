@@ -28,7 +28,7 @@ Example:
 
 # path.json
 
-`path_checkpoints` and `path_loras` can either be a string pointing to the folder where your models are stored or a list of strings, allowing you to have multiple folders with models.
+`path_checkpoints` and `path_loras` can either be a string pointing to the folder where your models are stored or a list of strings, allowing you to have multiple folders with models. (If you have multiple folders, models in `inbox` will be moved to the one first in the list.)
 
 path.json
 ```
