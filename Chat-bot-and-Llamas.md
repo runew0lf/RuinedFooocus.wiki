@@ -62,6 +62,16 @@ Output: the quaint charm of the cottage radiates warmth and invites a sense of h
 This is the sentence that needs to be rewritten:
 ```
 
+# Inline
+
+You can also write the system prompt as one line at the top of the normal prompt if you want to experiment.
+```
+system: give this animal a friend 
+
+cat 
+```
+And then press the 🦙 button.
+
 # settings.json
 
 To select a different model than the default `hugging-quants/Llama-3.2-3B-Instruct-Q8_0-GGUFi - *q8_0.gguf` you can either point RF to a file in `models\llm\`:
