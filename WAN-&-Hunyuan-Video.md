@@ -1,3 +1,8 @@
+<img src="https://github.com/user-attachments/assets/c22d1e19-4260-4aeb-ac78-ff782955d9ec" width="40%">
+<img src="https://github.com/user-attachments/assets/5b601a59-9566-4a6e-8aaa-7eeca33b9a40" width="30%">
+
+(Example of WAN 2.1 i2v) 
+
 # WAN & Hunyuan Video
 
 RuinedFooocus support generating videos with WAN 2.1 t2v, i2v and Hunyuan Video t2v.
