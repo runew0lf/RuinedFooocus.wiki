@@ -16,17 +16,17 @@ A step-by-step guide on how to install RuinedFooocus on different platforms and 
 3. Start RuinedFooocus with `python launch.py`
 4. Wait...
 
+# torchruntime
+
+RuinedFooocus will use [torchruntime](https://github.com/easydiffusion/torchruntime) to find a suitable torch version for you.
+
 # Verbose pip
 
 If you want to see what pip does while installing modules you can set the environment variable `LAUNCH_LIVE_OUTPUT=1`
 
-# CUDA version and llamas on GPU
-
-By default RuinedFooocus will install torch compiled with CUDA 12.4 and work with NVIDIA cards up to RTX40xx and llama-modules compiled to run on the CPU, which is slower but is a safer choice for people with less VRAM.
+# llamas on GPU
 
 If you want to change the setup, edit `settings\pip.json`. Edit the "setup" section and restart RF.
-
-"torch" can be: `cu124`, `cu128` (supports RTX50xx) or `cpu` (very slow)
 
 "llama" can be: `cpu` (slow) or `gpu` (uses some of the VRAM you might want for your image generation).  
 
@@ -36,12 +36,10 @@ settings\pip.json:
 ```
 {
   "setup": {
-    "torch": "cu124",
     "llama": "cpu"
   },
   "installed": {
-    "torch": "cu124",
-    "llama": "cpu"
+    "llama": "gpu"
   }
 }
 ```
