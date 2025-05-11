@@ -2,6 +2,7 @@ MCP - Model Context Protocol
 
 RuinedFooocus can act as a MCP server and serve as an image generator. To enable the MCP server add `--mcp` to the launch options.
 
+Config:
 ```
 {
   "mcpServers": {
