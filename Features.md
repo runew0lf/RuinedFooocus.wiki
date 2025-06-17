@@ -36,7 +36,7 @@ If you want to try different settings, select `Custom...`. The settings will be 
 * Image Number - The number of images to be generated. If you set this to 0 RF will keep generating infinitely.
 * Auto Negative Prompt - Automatically creates a Negative Prompt.
 * Negative Prompt - Here you can specify things you don't want in the resulting images.
-* Random Seed - Every image starts as an image of random noise, this is the seed number that will create that randomness. Unless you want to re-generate the same image you can keep this set to random.
+* Random Seed - Every image starts as an image of random noise, this is the seed number that will create that randomness. Unless you want to re-generate the same image you can keep this set to random. By default the seed will increase by one for each image you generate. If you, for some reason, want a static seed that doesn't change you can set a negative value. For example -1234 will use 1234 as seed. (-1 is still special and will give you a random value)
 
 # Models - Model
 
