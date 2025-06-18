@@ -13,5 +13,15 @@ Config:
   }
 }
 ```
+or
+```
+{
+  "mcpServers": {
+    "RuinedFooocus": {
+      "url": "http://localhost:7860/gradio_api/mcp/sse"
+    }
+  }
+}
+```
 
 This is still a bit experimental.
