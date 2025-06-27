@@ -17,10 +17,6 @@ You can split up your prompt with `---`. Letting you generate multiple different
 
 ![image](https://github.com/runew0lf/RuinedFooocus/assets/13150150/1a853911-26ac-4d36-bf3f-84a1d4eaf79f)
 
-# Hurt me plenty
-
-To get access to more settings, click the checkbox in the lower left corner.
-
 # Settings
 
 While other Stable Diffusion user interfaces gives you access to lots and lots of settings like steps, cfg, samplers, schedulers, seeds, width and height, RF tries to hide as much of the confusing details as possible. Most of the time the default Performance and Aspect Ratio presets will be more than enough, but if you want to tweak settings to fit your needs you can always add your own.
