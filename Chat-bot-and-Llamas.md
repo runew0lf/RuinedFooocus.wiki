@@ -26,11 +26,11 @@ type in all caps) and speak in the style of a troll and keep the answers short."
 ```
 
 The chatbots optionally have access to tools to generate images. This only works with some models and can change the behavior of the LLM, which is why you need to enable it in the Settings tab. There is a list below with models that seem to work well, you will need to download
-these manually. (This is still a bit experimental.)
+these manually. (This is still a bit experimental.) Images will be generated using the default settings.
 
 * [Qwen2.5-7B-Instruct](https://nexa.ai/Qwen/Qwen2.5-7B-Instruct/gguf-q4_K_M/readme)
 * [Llama3.2-3B-Instruct](https://nexa.ai/meta/Llama3.2-3B-Instruct/gguf-q4_K_M/readme) (fails to use the tool sometimes)
-* Qwen2.5-7B-Instruct-abliterated-v2 from the dropdown in Settings.
+* Qwen2.5-7B-Instruct-abliterated-v2 from the dropdown in Settings. (Q6 and up seem to work best.)
 
 # Llamas
 
