@@ -30,6 +30,7 @@ these manually. (This is still a bit experimental.)
 
 * [Qwen2.5-7B-Instruct](https://nexa.ai/Qwen/Qwen2.5-7B-Instruct/gguf-q4_K_M/readme)
 * [Llama3.2-3B-Instruct](https://nexa.ai/meta/Llama3.2-3B-Instruct/gguf-q4_K_M/readme) (fails to use the tool sometimes)
+* Qwen2.5-7B-Instruct-abliterated-v2 from the dropdown in Settings.
 
 # Llamas
 
