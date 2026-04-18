@@ -24,22 +24,4 @@ RuinedFooocus will use [torchruntime](https://github.com/easydiffusion/torchrunt
 
 If you want to see what pip does while installing modules you can set the environment variable `LAUNCH_LIVE_OUTPUT=1`
 
-# llamas on GPU
 
-If you want to change the setup, edit `settings\pip.json`. Edit the "setup" section and restart RF.
-
-"llama" can be: `cpu` (slow) or `gpu` (uses some of the VRAM you might want for your image generation).  
-
-To force a reinstall you can edit the "installed" section and put `reinstall` for the part you want removed and reinstalled. 
-
-settings\pip.json:
-```
-{
-  "setup": {
-    "llama": "cpu"
-  },
-  "installed": {
-    "llama": "gpu"
-  }
-}
-```
