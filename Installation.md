@@ -11,7 +11,7 @@ A step-by-step guide on how to install RuinedFooocus on different platforms and 
 
 # Installation (Linux)
 
-1. Make user you are using python 3.10 with `python --version`. If you don't have 3.10, you can use [pyenv](https://github.com/pyenv/pyenv) to setup a virtual environment with the correct version.
+1. RF has been tested with python 3.10 and 3.13. You can check with `python --version`. It is recommended to use [pyenv](https://github.com/pyenv/pyenv) to setup a virtual environment with the correct version.
 2. If you didn't use pyenv, create a virtual environment with `python -m venv venv` and then `venv/bin/activate`.
 3. Start RuinedFooocus with `python launch.py`
 4. Wait...
