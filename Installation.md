@@ -42,7 +42,8 @@ Or if you want the latest nightly torch for NVIDIA cuda: `pip.exe install --pre 
 
 If you want to see what pip does while installing modules you can set the environment variable `LAUNCH_LIVE_OUTPUT=1`
 
-# Known installation issues
+# Known issues
 
 * Sometimes torchruntime fails find the best torch version. (See above)
 * On Windows, sometimes you get issues running RF if it is installed in `C:\Users\`, try creating and moving RF to a folder directly under `C:\` like `C:\RF\`.
+* Having onboard graphics might cause issues with torch not finding the right GPU. If you are not using it, disabling it in the BIOS can help.
