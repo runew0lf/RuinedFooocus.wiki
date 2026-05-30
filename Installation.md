@@ -33,7 +33,7 @@ If you want to manually install torch there are a couple of steps you need to ta
 * Open up a cmd window with `Win+R` and type `cmd`.
 * cd to your RF installation, cd into `python_embeded\Scripts`.
 * Then remove the old installation: `python.exe -m pip uninstall torch torchvision torchaudio`
-* Install the torch that fits your GPU. ComfyUI has a good (guide)[https://github.com/Comfy-Org/ComfyUI#manual-install-windows-linux].
+* Install the torch that fits your GPU. ComfyUI has a good [guide](https://github.com/Comfy-Org/ComfyUI#manual-install-windows-linux).
 
 For example for AMD RX9000 series cards: `pip.exe install --pre torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all`.
 Or if you want the latest nightly torch for NVIDIA cuda: `pip.exe install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu132`
