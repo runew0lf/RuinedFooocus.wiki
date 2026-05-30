@@ -16,12 +16,33 @@ A step-by-step guide on how to install RuinedFooocus on different platforms and 
 3. Start RuinedFooocus with `python launch.py`
 4. Wait...
 
-# torchruntime
+# Force reinstallation
+
+You can trigger RF to reinstall the python packages by creating files (or copying them from `RuinedFooocus\help\`:
+
+* `reinstall` - Will trigger a reinstall of _all_ packages.
+* `reinstalltorch` - Reinstalls torch.
+
+# torchruntime and torch version
 
 RuinedFooocus will use [torchruntime](https://github.com/easydiffusion/torchruntime) to find a suitable torch version for you.
+
+If you want to manually install torch there are a couple of steps you need to take.
+
+* FIRST!!! We need to stop RF from "updating" torch. Create (or copy) `freezetorch` to you `RuinedFooocus` folder.
+* Open up a cmd window with `Win+R` and type `cmd`.
+* cd to your RF installation, cd into `python_embeded\Scripts`.
+* Then remove the old installation: `python.exe -m pip uninstall torch torchvision torchaudio`
+* Install the torch that fits your GPU. ComfyUI has a good (guide)[https://github.com/Comfy-Org/ComfyUI#manual-install-windows-linux].
+
+For example for AMD RX9000 series cards: `pip.exe install --pre torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all`.
+Or if you want the latest nightly torch for NVIDIA cuda: `pip.exe install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu132`
 
 # Verbose pip
 
 If you want to see what pip does while installing modules you can set the environment variable `LAUNCH_LIVE_OUTPUT=1`
 
+# Known installation issues
 
+* Sometimes torchruntime fails find the best torch version. (See above)
+* On Windows, sometimes you get issues running RF if it is installed in `C:\Users\`, try creating and moving RF to a folder directly under `C:\` like `C:\RF\`.
