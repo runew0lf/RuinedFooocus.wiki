@@ -29,7 +29,7 @@ RuinedFooocus will use [torchruntime](https://github.com/easydiffusion/torchrunt
 
 If you want to manually install torch there are a couple of steps you need to take.
 
-* FIRST!!! We need to stop RF from "updating" torch. Create (or copy) `freezetorch` to you `RuinedFooocus` folder.
+* FIRST!!! We need to stop RF from "updating" torch. Create a file and name it `freezetorch` in your `RuinedFooocus` folder.
 * Open up a cmd window with `Win+R` and type `cmd`.
 * cd to your RF installation, cd into `python_embeded\Scripts`.
 * Then remove the old installation: `python.exe -m pip uninstall torch torchvision torchaudio`
