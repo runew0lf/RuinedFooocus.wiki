@@ -54,8 +54,8 @@ URL: https://huggingface.co/krea/Krea-2-Raw
 URL: https://huggingface.co/Alpha-VLLM/Lumina-Image-2.0
 
 ### Mage Flow / Mage Flow Edit
-URL: https://huggingface.co/Comfy-Org/Mage-Flow
-URL: https://huggingface.co/microsoft/Mage-Flow
+* https://huggingface.co/Comfy-Org/Mage-Flow
+* https://huggingface.co/microsoft/Mage-Flow
 
 To use the Image Edit functionallity. Drop an image into the "Input Image" in the PowerUp tab. Make sure CheatCode is not selected and set to None. Then write what you want to change in the Prompt.
 
