@@ -53,6 +53,30 @@ URL: https://huggingface.co/krea/Krea-2-Raw
 ### Lumina2
 URL: https://huggingface.co/Alpha-VLLM/Lumina-Image-2.0
 
+### Mage Flow / Mage Flow Edit
+URL: https://huggingface.co/Comfy-Org/Mage-Flow
+URL: https://huggingface.co/microsoft/Mage-Flow
+
+To use the Image Edit functionallity. Drop an image into the "Input Image" in the PowerUp tab. Make sure CheatCode is not selected and set to None. Then write what you want to change in the Prompt.
+
+```
+#!add performance
+name: Mage Flow
+steps: 20
+cfg: 5
+sampler: euler
+scheduler: linear_quadratic
+```
+
+```
+#!add performance
+name: Mage Flow Turbo
+steps: 4
+cfg: 1
+sampler: euler
+scheduler: linear_quadratic
+```
+
 ### NewBieImage
 URL: https://huggingface.co/NewBie-AI/NewBie-image-Exp0.1
 
