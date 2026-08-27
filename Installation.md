@@ -1,3 +1,7 @@
+# Installation script
+
+The easiest way to install is probably using the [rf-setup](https://github.com/yownas/rf-setup) script. It helps you choose python version, download the latest version of RuinedFooocus and optionally allow you to manually select a torch version that fits your GPU.
+
 # Installation (Windows)
 
 A step-by-step guide on how to install RuinedFooocus on different platforms and devices.
