@@ -4,6 +4,8 @@ Development of Ruined Fooocus was made mostly with the SDXL type in mind. Some m
 
 Also be aware that distilled versions of models that require fewer steps like Turbo, Schnell, LCM, DMD2, etc., also want different settings.
 
+RF will also automatically find text encoders and VAE for the supported models, if they aren't included in the safetensors file.
+
 You can find more models at [CivitAI](https://civitai.com), [CivArchive](https://civarchive.com/), [HuggingFace](https://huggingface.co/).
 
 # Image models
