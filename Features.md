@@ -52,40 +52,6 @@ To add a LoRA, click on the `+` and select the one you want. Select a LoRA and c
 
 At the bottom you will see the trigger words used by the LoRAs. They are collected from CivitAI, and if you wish to change them each LoRA has a .txt file in `RuinedFooocus\cache\loras` you can edit. 
 
-# Models - MergeMaker
-
-![image](https://github.com/user-attachments/assets/48e273d1-2a14-4a3d-8da9-9f5fd524b102)
-
-If you have been looking for models to download you have probably seen "checkpoint merges". These are models that instead of being trained, is a mixture of other models, to create a new one that has the features the creator wants. You can make your own by adding models (and LoRAs) just as you you did with LoRAs above. Give it a name, a short comment and press `Save`.
-
-The merge will show up under Models like this.
-
-![image](https://github.com/user-attachments/assets/16057ac5-2b5e-4afe-a6b2-24b800d7a95e)
-
-Loading merges can take a while since you need to load all added models. If you want to save some time for the next time you want to check `Save cached safetensor of merged model` and a checkpoint will be saved in `RuinedFooocs\cache\merges`. The .merge files are small but take longer to load, checkpoint files are bigger (around 6GB) but loads faster. So it is up to you which you like better.
-
-If you want to edit/create a merge-file, simply open them in a text editor. You need a `base` model that the other models will be added to. The weight of the models can be any number, these are scaled down (or up) to the value in `normalize` to get a model that works nicely. You probably don't want to change normalize to anything but 1.0, but you are free to experiment.
-You can also add LoRAs. The weight of these are just as if you would add them in RF's web gui. And `cache` is if you want to generate a safetensors file or not.
-
-```
-{
-  "comment": "test",
-  "base": {
-    "name": "eldritchPhotography_v10.safetensors",
-    "weight": 1.0
-  },
-  "models": [
-    {
-      "name": "crystalClearXL_ccxl.safetensors",
-      "weight": 1.0
-    }
-  ],
-  "loras": [],
-  "normalize": 1.0,
-  "cache": false
-}
-```
-
 #  Random prompt with "One Button"
 
 This will automatically generate a completely random prompt using [OneButtonPrompt](https://github.com/AIrjen/OneButtonPrompt).
