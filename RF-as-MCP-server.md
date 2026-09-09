@@ -8,7 +8,7 @@ Config:
 {
   "mcpServers": {
     "RuinedFooocus": {
-      "url": "http://localhost:7860/gradio_api/mcp/sse"
+      "url": "http://localhost:7860/gradio_api/mcp"
     }
   }
 }
