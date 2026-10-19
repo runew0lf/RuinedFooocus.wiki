@@ -40,6 +40,9 @@ URL: https://huggingface.co/black-forest-labs/FLUX.2-klein-4B
 ### Flux2Klein9B
 URL: https://huggingface.co/black-forest-labs/FLUX.2-klein-9B
 
+### Flux3
+URL: https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy
+
 ### HiDream
 URL: https://huggingface.co/HiDream-ai/HiDream-I1-Full
 
@@ -78,6 +81,8 @@ cfg: 1
 sampler: euler
 scheduler: linear_quadratic
 ```
+### MOSS Image
+URL: https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base
 
 ### NewBieImage
 URL: https://huggingface.co/NewBie-AI/NewBie-image-Exp0.1
