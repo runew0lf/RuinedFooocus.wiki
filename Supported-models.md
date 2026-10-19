@@ -108,5 +108,12 @@ URL: https://huggingface.co/Tongyi-MAI/Z-Image
 # Video models
 
 ### LTXV2.3
+
+### LTXV2.5
+URL: https://huggingface.co/Lightricks/LTX-2.5
+
+### MiniMax H3
+URL: https://huggingface.co/MiniMaxAI/MiniMax-H3
+
 ### (TODO add more)
 
