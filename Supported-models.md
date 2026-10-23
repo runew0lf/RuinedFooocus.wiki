@@ -28,6 +28,9 @@ URL: https://huggingface.co/nvidia/Cosmos-Predict2-2B-Text2Image
 ### ErnieImage
 URL: https://huggingface.co/baidu/ERNIE-Image
 
+### Fibo2
+URL: https://huggingface.co/briaai/Fibo-2.0-dev
+
 ### Flux
 URL: https://huggingface.co/black-forest-labs/FLUX.1-dev
 
