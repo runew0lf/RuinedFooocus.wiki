@@ -2,23 +2,24 @@
 
 The easiest way to install is probably using the [rf-setup](https://github.com/yownas/rf-setup) script. It helps you choose python version, download the latest version of RuinedFooocus and optionally allow you to manually select a torch version that fits your GPU.
 
-# Installation (Windows)
+1. Download [rf-setup.ps1](https://github.com/runew0lf/RuinedFooocus/releases/download/rf-setup/rf-setup.ps1) (Windows) or [rf-setup.sh](https://github.com/runew0lf/RuinedFooocus/releases/download/rf-setup/rf-setup.sh) (Linux) and save it in an empty new folder where you want to install RuinedFooocus.
+2. Run the script.
+3. In the menu, select python version.
+4. Install RuinedFoocus by selecting branch (you most likely want the "main" branch)
+5. Optional: Select Torch version. RuinedFooocus will try to automatically find a good version that fits your GPU, but AMD users might need to force a specific version.
+6. Optional (but recommended): Create a run.bat or run.sh script that will start RuinedFooocus
+7. Run run. :)
 
-A step-by-step guide on how to install RuinedFooocus on different platforms and devices.
+The first run _will_ take a long time since there are a lot of python modules and some initial models to download and install. 
 
-1. There are two versions of RuinedFooocus, [2.0](https://github.com/runew0lf/RuinedFooocus/releases/tag/Release-2.0.0) (latest) and [retro](https://github.com/runew0lf/RuinedFooocus/releases/tag/Retro) (old version if you prefer an outdated gradio). 
-2. Download either of the `.7z` files. The "full" version contain most of the python modules and is much larger, use this if you have issued getting the smaller installation file.
-2. Uncompress the file with [7-zip](https://7-zip.org/) and run the “run.bat” file.
-3. The software will automatically download the necessary models from the Internet.
-4. If you already have the models, you can copy them to the `RuinedFooocus\models\checkpoints` folder to speed up the installation.
-5. Wait for the installation to complete and launch the software.
+# Manual installation
 
-# Installation (Linux)
+If you don't want to use the script, but rather setup your own python environment, you can do that.
 
-1. RF has been tested with python 3.10 and 3.13. You can check with `python --version`. It is recommended to use [pyenv](https://github.com/pyenv/pyenv) to setup a virtual environment with the correct version.
-2. If you didn't use pyenv, create a virtual environment with `python -m venv venv` and then `venv/bin/activate`.
-3. Start RuinedFooocus with `python launch.py`
-4. Wait...
+* Setup and activate an environment with python 3.13
+* Clone https://github.com/runew0lf/RuinedFooocus.git with git
+* Install some initial requirements `pip install -r requirements_versions.txt`
+* Start with `python entry_with_update.py` (or `python launch.py` to skip "git pull" at startup)
 
 # Force reinstallation
 
